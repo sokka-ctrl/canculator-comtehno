@@ -1,0 +1,12 @@
+a = int(input("Первое число: "))
+b = int(input("Второе число: "))
+op = input("Оператор + - * / ")
+
+if op == "+":
+    print(a + b)
+if op == "-":
+    print(a - b)
+if op == "*":
+    print(a * b)
+if op == "/":
+    print(a / b)
